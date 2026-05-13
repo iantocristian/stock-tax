@@ -1,0 +1,15 @@
+{
+  "name": "stock-tax",
+  "version": "2.0.0",
+  "description": "IBKR → Romanian tax calculator (DU / ANAF)",
+  "main": "ibkr-tax-2025.js",
+  "scripts": {
+    "start": "node ibkr-tax-2025.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "private": true,
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "yargs": "^17.7.2"
+  }
+}

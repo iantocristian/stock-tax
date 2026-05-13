@@ -1,0 +1,17 @@
+Year,Country,IncomeType,Currency,Native_Net,Native_ForeignTax,BNR_AnnualAvg,RON_AnnualNet,RON_ForeignTax
+2025,DE,dividende,USD,-0.24,0,4.4705,-1.07,0
+2025,DK,dividende,USD,4.12,1.58,4.4705,18.42,7.06
+2025,GB,dividende,USD,-0.66,0,4.4705,-2.95,0
+2025,JP,dividende,USD,7.81,1.65,4.4705,34.91,7.38
+2025,NL,dividende,USD,28.86,5.1,4.4705,129.02,22.8
+2025,US,dividende,USD,220.77,24.53,4.4705,986.96,109.66
+2025,CA,transfer_titluri_si_instrumente_financiare,USD,322.2,0,4.4705,1440.42,0
+2025,CN,transfer_titluri_si_instrumente_financiare,USD,824.13,0,4.4705,3684.29,0
+2025,DE,transfer_titluri_si_instrumente_financiare,USD,62.31,0,4.4705,278.56,0
+2025,DK,transfer_titluri_si_instrumente_financiare,EUR,-345.4,0,5.0415,-1741.35,0
+2025,DK,transfer_titluri_si_instrumente_financiare,USD,129.65,0,4.4705,579.61,0
+2025,GB,transfer_titluri_si_instrumente_financiare,GBP,-803.68,0,5.8854,-4729.96,0
+2025,GB,transfer_titluri_si_instrumente_financiare,USD,305.53,0,4.4705,1365.89,0
+2025,JP,transfer_titluri_si_instrumente_financiare,USD,476.17,0,4.4705,2128.73,0
+2025,NL,transfer_titluri_si_instrumente_financiare,USD,682.07,0,4.4705,3049.23,0
+2025,US,transfer_titluri_si_instrumente_financiare,USD,25726.53,0,4.4705,115011.32,0

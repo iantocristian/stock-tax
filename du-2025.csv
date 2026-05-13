@@ -1,0 +1,15 @@
+Year,Country,IncomeType,RON_AnnualNet,RON_ForeignTax
+2025,DE,dividende,-1.07,0
+2025,DK,dividende,18.42,7.06
+2025,GB,dividende,-2.95,0
+2025,JP,dividende,34.91,7.38
+2025,NL,dividende,129.02,22.8
+2025,US,dividende,986.96,109.66
+2025,CA,transfer_titluri_si_instrumente_financiare,1440.42,0
+2025,CN,transfer_titluri_si_instrumente_financiare,3684.29,0
+2025,DE,transfer_titluri_si_instrumente_financiare,278.56,0
+2025,DK,transfer_titluri_si_instrumente_financiare,-1161.74,0
+2025,GB,transfer_titluri_si_instrumente_financiare,-3364.07,0
+2025,JP,transfer_titluri_si_instrumente_financiare,2128.73,0
+2025,NL,transfer_titluri_si_instrumente_financiare,3049.23,0
+2025,US,transfer_titluri_si_instrumente_financiare,115011.32,0
